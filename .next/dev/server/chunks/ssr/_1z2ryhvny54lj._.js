@@ -701,7 +701,7 @@ function HeroCarousel({ onExplore, onSimulate }) {
         id: "topo",
         "aria-roledescription": "carrossel",
         "aria-label": "Destaques Peugeot 2027",
-        className: "relative isolate h-svh min-h-[680px] overflow-hidden bg-ink text-ink-foreground",
+        className: "relative isolate h-svh min-h-[640px] max-h-[960px] overflow-hidden bg-ink text-ink-foreground",
         onMouseEnter: ()=>setPaused(true),
         onMouseLeave: ()=>setPaused(false),
         onFocus: ()=>setPaused(true),
@@ -723,76 +723,76 @@ function HeroCarousel({ onExplore, onSimulate }) {
                             className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("object-cover object-[70%_center] transition-transform duration-[8000ms] ease-out", index === active ? "scale-105" : "scale-100")
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 86,
+                            lineNumber: 99,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             "aria-hidden": "true",
-                            className: "absolute inset-0 bg-gradient-to-r from-ink via-ink/75 to-ink/10 md:via-ink/55"
+                            className: "absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/15 md:via-ink/60"
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 97,
+                            lineNumber: 110,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             "aria-hidden": "true",
-                            className: "absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-ink to-transparent"
+                            className: "absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-ink to-transparent"
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 101,
+                            lineNumber: 114,
                             columnNumber: 11
                         }, this),
                         index === active && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "relative mx-auto flex h-full max-w-7xl flex-col justify-end px-4 pb-52 pt-28 md:px-8 md:pb-60",
+                            className: "relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 pb-36 pt-24 md:px-8 md:pb-44 md:pt-28",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex max-w-2xl flex-col gap-6",
+                                className: "flex max-w-2xl flex-col gap-4 md:gap-5",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "hero-rise w-fit rounded-sm border border-accent/40 bg-accent/10 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] text-accent",
+                                        className: "hero-rise w-fit rounded-sm border border-[#EF4444]/50 bg-[#DC2626]/20 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] text-[#FCA5A5]",
                                         style: {
                                             animationDelay: "100ms"
                                         },
                                         children: slide.badge
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                        lineNumber: 106,
+                                        lineNumber: 122,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "hero-rise text-sm font-medium text-ink-foreground/60",
+                                        className: "hero-rise text-sm font-medium text-ink-foreground/70",
                                         style: {
                                             animationDelay: "180ms"
                                         },
                                         children: slide.model
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                        lineNumber: 112,
+                                        lineNumber: 128,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
-                                        className: "hero-rise text-balance text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-7xl",
+                                        className: "hero-rise text-balance text-3xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl",
                                         style: {
                                             animationDelay: "260ms"
                                         },
                                         children: slide.title
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                        lineNumber: 115,
+                                        lineNumber: 134,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "hero-rise max-w-xl text-pretty text-base leading-relaxed text-ink-foreground/75 md:text-lg",
+                                        className: "hero-rise max-w-xl text-pretty text-sm leading-relaxed text-ink-foreground/75 sm:text-base md:text-lg",
                                         style: {
                                             animationDelay: "360ms"
                                         },
                                         children: slide.subtitle
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                        lineNumber: 121,
+                                        lineNumber: 140,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "hero-rise flex flex-wrap gap-3 pt-2",
+                                        className: "hero-rise flex flex-wrap gap-3 pt-1",
                                         style: {
                                             animationDelay: "460ms"
                                         },
@@ -800,7 +800,7 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
                                                 onClick: ()=>onExplore(slide.vehicleId),
-                                                className: "flex items-center gap-2 rounded-md bg-ink-foreground px-6 py-3.5 text-sm font-semibold text-ink transition-opacity hover:opacity-90",
+                                                className: "flex items-center gap-2 rounded-md bg-ink-foreground px-6 py-3 text-sm font-semibold text-ink transition-opacity hover:opacity-90",
                                                 children: [
                                                     "Explorar Modelo",
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowRight$3e$__["ArrowRight"], {
@@ -808,50 +808,50 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                                         "aria-hidden": "true"
                                                     }, void 0, false, {
                                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                                        lineNumber: 134,
+                                                        lineNumber: 156,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                                lineNumber: 128,
+                                                lineNumber: 150,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                                 type: "button",
                                                 onClick: ()=>onSimulate(slide.vehicleId),
-                                                className: "rounded-md border border-ink-foreground/30 px-6 py-3.5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent",
+                                                className: "rounded-md border border-ink-foreground/30 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#EF4444] hover:text-[#FCA5A5]",
                                                 children: "Simular Parcelas"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                                lineNumber: 136,
+                                                lineNumber: 158,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                        lineNumber: 127,
+                                        lineNumber: 146,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                lineNumber: 105,
+                                lineNumber: 121,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 104,
+                            lineNumber: 120,
                             columnNumber: 13
                         }, this)
                     ]
                 }, slide.vehicleId, true, {
                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                    lineNumber: 75,
+                    lineNumber: 86,
                     columnNumber: 9
                 }, this)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute inset-x-0 bottom-28 z-20 md:bottom-32",
+                className: "absolute inset-x-0 bottom-24 z-20 md:bottom-28",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 md:px-8",
                     children: [
@@ -868,7 +868,7 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                             className: "relative block h-0.5 w-full overflow-hidden bg-ink-foreground/20",
                                             children: [
                                                 index === active && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                    className: "absolute inset-0 origin-left bg-accent motion-reduce:animate-none",
+                                                    className: "absolute inset-0 origin-left bg-[#DC2626] motion-reduce:animate-none",
                                                     style: {
                                                         animation: `hero-progress ${SLIDE_DURATION_MS}ms linear forwards`,
                                                         animationPlayState: paused ? "paused" : "running"
@@ -876,43 +876,44 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                                     onAnimationEnd: ()=>go(active + 1)
                                                 }, `progress-${active}`, false, {
                                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                                    lineNumber: 164,
+                                                    lineNumber: 186,
                                                     columnNumber: 21
                                                 }, this),
                                                 index < active && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     className: "absolute inset-0 bg-ink-foreground/50"
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                                    lineNumber: 174,
-                                                    columnNumber: 38
+                                                    lineNumber: 197,
+                                                    columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 162,
+                                            lineNumber: 184,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("hidden text-xs tabular-nums transition-colors sm:block", index === active ? "text-ink-foreground" : "text-ink-foreground/45 group-hover:text-ink-foreground/75"),
                                             children: [
                                                 String(index + 1).padStart(2, "0"),
-                                                " · ",
+                                                " ·",
+                                                " ",
                                                 slide.model.replace("Peugeot ", "").replace(" 2027", "")
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 176,
+                                            lineNumber: 200,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, slide.vehicleId, true, {
                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                    lineNumber: 154,
+                                    lineNumber: 176,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 152,
+                            lineNumber: 174,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -921,14 +922,14 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     type: "button",
                                     onClick: ()=>go(active - 1),
-                                    className: "flex size-11 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground",
+                                    className: "flex size-10 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground md:size-11",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__["ChevronLeft"], {
                                             className: "size-5",
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 193,
+                                            lineNumber: 220,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -936,26 +937,26 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                             children: "Slide anterior"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 194,
+                                            lineNumber: 221,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                    lineNumber: 188,
+                                    lineNumber: 215,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     type: "button",
                                     onClick: ()=>go(active + 1),
-                                    className: "flex size-11 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground",
+                                    className: "flex size-10 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground md:size-11",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {
                                             className: "size-5",
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 201,
+                                            lineNumber: 228,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -963,75 +964,75 @@ function HeroCarousel({ onExplore, onSimulate }) {
                                             children: "Próximo slide"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                            lineNumber: 202,
+                                            lineNumber: 229,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                    lineNumber: 196,
+                                    lineNumber: 223,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 187,
+                            lineNumber: 214,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                    lineNumber: 151,
+                    lineNumber: 173,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/carmax/hero-carousel.tsx",
-                lineNumber: 150,
+                lineNumber: 172,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute inset-x-0 bottom-4 z-20 px-4 md:bottom-6 md:px-8",
+                className: "absolute inset-x-0 bottom-3 z-20 px-4 md:bottom-5 md:px-8",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
                     className: "mx-auto grid max-w-7xl grid-cols-3 overflow-hidden rounded-lg border border-ink-foreground/10 bg-ink-foreground/5 backdrop-blur-xl",
                     children: highlights.map(({ icon: Icon, label })=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
-                            className: "flex flex-col items-start gap-2 border-r border-ink-foreground/10 px-3 py-3 last:border-r-0 sm:flex-row sm:items-center sm:gap-3 md:px-6 md:py-4",
+                            className: "flex flex-col items-start gap-1.5 border-r border-ink-foreground/10 px-3 py-2.5 last:border-r-0 sm:flex-row sm:items-center sm:gap-3 md:px-6 md:py-3.5",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
-                                    className: "size-5 shrink-0 text-accent",
+                                    className: "size-4 shrink-0 text-[#EF4444] md:size-5",
                                     "aria-hidden": "true"
                                 }, void 0, false, {
                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                    lineNumber: 215,
+                                    lineNumber: 242,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "text-xs font-medium leading-snug text-ink-foreground/85 md:text-sm",
+                                    className: "text-[11px] font-medium leading-snug text-ink-foreground/85 md:text-sm",
                                     children: label
                                 }, void 0, false, {
                                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                                    lineNumber: 216,
+                                    lineNumber: 246,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, label, true, {
                             fileName: "[project]/components/carmax/hero-carousel.tsx",
-                            lineNumber: 211,
+                            lineNumber: 238,
                             columnNumber: 13
                         }, this))
                 }, void 0, false, {
                     fileName: "[project]/components/carmax/hero-carousel.tsx",
-                    lineNumber: 209,
+                    lineNumber: 236,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/carmax/hero-carousel.tsx",
-                lineNumber: 208,
+                lineNumber: 235,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/carmax/hero-carousel.tsx",
-        lineNumber: 64,
+        lineNumber: 75,
         columnNumber: 5
     }, this);
 }
@@ -1570,6 +1571,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$clock$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Clock$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/clock.mjs [app-ssr] (ecmascript) <export default as Clock>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/map-pin.mjs [app-ssr] (ecmascript) <export default as MapPin>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/message-circle.mjs [app-ssr] (ecmascript) <export default as MessageCircle>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/phone.mjs [app-ssr] (ecmascript) <export default as Phone>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/vehicles.ts [app-ssr] (ecmascript)");
 ;
 ;
@@ -1579,21 +1581,28 @@ function SiteFooter() {
         className: "bg-ink text-ink-foreground",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mx-auto grid max-w-7xl grid-cols-1 gap-10 px-4 py-16 md:grid-cols-3 md:px-8",
+                className: "mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-12 md:grid-cols-3 md:gap-10 md:py-16 md:px-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex flex-col gap-3",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "flex items-center gap-2 text-lg font-bold tracking-tight",
+                                className: "flex items-center gap-2.5 text-lg font-extrabold tracking-tight",
                                 children: [
-                                    "CARMAX",
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "inline-flex items-center rounded bg-[#DC2626] px-2 py-0.5 font-black tracking-wider text-white",
+                                        children: "CARMAX"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 11,
+                                        columnNumber: 13
+                                    }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "h-4 w-px bg-ink-foreground/40",
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-footer.tsx",
-                                        lineNumber: 11,
+                                        lineNumber: 14,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1601,106 +1610,165 @@ function SiteFooter() {
                                         children: "PEUGEOT"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-footer.tsx",
-                                        lineNumber: 12,
+                                        lineNumber: 18,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-footer.tsx",
-                                lineNumber: 9,
+                                lineNumber: 10,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "max-w-xs text-sm leading-relaxed text-ink-foreground/60",
-                                children: "Concessionária autorizada Peugeot em Uruguaiana, Rio Grande do Sul."
+                                className: "max-w-xs text-sm leading-relaxed text-ink-foreground/65",
+                                children: "Tradição automotiva em Uruguaiana desde 2007. Veículos 0km Peugeot, seminovos multimarcas selecionados, peças originais e oficina especializada."
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/site-footer.tsx",
-                                lineNumber: 14,
+                                lineNumber: 20,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/site-footer.tsx",
-                        lineNumber: 8,
+                        lineNumber: 9,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
-                        className: "flex flex-col gap-4 text-sm text-ink-foreground/75",
+                        className: "flex flex-col gap-3.5 text-sm text-ink-foreground/80",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                 className: "flex items-start gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$map$2d$pin$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MapPin$3e$__["MapPin"], {
-                                        className: "mt-0.5 size-4 shrink-0 text-accent",
+                                        className: "mt-0.5 size-4 shrink-0 text-[#EF4444]",
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-footer.tsx",
-                                        lineNumber: 21,
+                                        lineNumber: 29,
                                         columnNumber: 13
                                     }, this),
-                                    "Uruguaiana - RS, Brasil"
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        children: "Rua Quinze de Novembro, 2915 — Centro, Uruguaiana - RS"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 33,
+                                        columnNumber: 13
+                                    }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-footer.tsx",
-                                lineNumber: 20,
+                                lineNumber: 28,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                className: "flex items-start gap-3",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"], {
+                                        className: "mt-0.5 size-4 shrink-0 text-[#EF4444]",
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 36,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        children: "(55) 3411-7797 · (55) 3411-1117"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 40,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/carmax/site-footer.tsx",
+                                lineNumber: 35,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
                                 className: "flex items-start gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$clock$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Clock$3e$__["Clock"], {
-                                        className: "mt-0.5 size-4 shrink-0 text-accent",
+                                        className: "mt-0.5 size-4 shrink-0 text-[#EF4444]",
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-footer.tsx",
-                                        lineNumber: 25,
+                                        lineNumber: 43,
                                         columnNumber: 13
                                     }, this),
-                                    "Seg a Sex, 8h às 18h · Sáb, 8h às 12h"
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        children: "Seg a Sex, 8h às 18h · Sáb, 8h às 12h"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 47,
+                                        columnNumber: 13
+                                    }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-footer.tsx",
-                                lineNumber: 24,
+                                lineNumber: 42,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/site-footer.tsx",
-                        lineNumber: 19,
+                        lineNumber: 27,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex flex-col items-start gap-3",
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                            href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de falar com um consultor da Carmax Peugeot."),
-                            target: "_blank",
-                            rel: "noopener noreferrer",
-                            className: "flex items-center gap-2 rounded-md bg-accent px-5 py-3 text-sm font-semibold text-accent-foreground transition-opacity hover:opacity-90",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
-                                    className: "size-4",
-                                    "aria-hidden": "true"
-                                }, void 0, false, {
-                                    fileName: "[project]/components/carmax/site-footer.tsx",
-                                    lineNumber: 37,
-                                    columnNumber: 13
-                                }, this),
-                                "Falar com Consultor"
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/components/carmax/site-footer.tsx",
-                            lineNumber: 31,
-                            columnNumber: 11
-                        }, this)
-                    }, void 0, false, {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá, equipe Carmax! Vim pelo site e gostaria de falar com um consultor."),
+                                target: "_blank",
+                                rel: "noopener noreferrer",
+                                className: "flex w-full items-center justify-center gap-2 rounded-md bg-[#DC2626] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#B91C1C] sm:w-auto",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
+                                        className: "size-4",
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 60,
+                                        columnNumber: 13
+                                    }, this),
+                                    "Falar com Consultor"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/carmax/site-footer.tsx",
+                                lineNumber: 52,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                href: "https://www.instagram.com/carmaxveiculos/",
+                                target: "_blank",
+                                rel: "noopener noreferrer",
+                                className: "flex w-full items-center justify-center gap-2 rounded-md border border-ink-foreground/20 px-5 py-2.5 text-sm font-medium text-ink-foreground/85 transition-colors hover:border-ink-foreground/50 hover:text-ink-foreground sm:w-auto",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(Instagram, {
+                                        className: "size-4 text-[#EF4444]",
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-footer.tsx",
+                                        lineNumber: 69,
+                                        columnNumber: 13
+                                    }, this),
+                                    "@carmaxveiculos"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/carmax/site-footer.tsx",
+                                lineNumber: 63,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
                         fileName: "[project]/components/carmax/site-footer.tsx",
-                        lineNumber: 30,
+                        lineNumber: 51,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/carmax/site-footer.tsx",
-                lineNumber: 7,
+                lineNumber: 8,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1710,22 +1778,22 @@ function SiteFooter() {
                     children: [
                         "Preços, condições e disponibilidade sujeitos a alteração sem aviso prévio. Imagens meramente ilustrativas. Financiamento sujeito à aprovação de crédito. © ",
                         new Date().getFullYear(),
-                        " Carmax Peugeot."
+                        " Carmax Veículos & Peugeot — Uruguaiana/RS."
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/carmax/site-footer.tsx",
-                    lineNumber: 43,
+                    lineNumber: 75,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/carmax/site-footer.tsx",
-                lineNumber: 42,
+                lineNumber: 74,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/carmax/site-footer.tsx",
-        lineNumber: 6,
+        lineNumber: 7,
         columnNumber: 5
     }, this);
 }
@@ -1776,48 +1844,55 @@ function SiteHeader({ onLinhaPro }) {
         if (href === "#linha-pro") onLinhaPro();
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
-        className: "fixed inset-x-0 top-0 z-40 border-b border-ink-foreground/10 bg-ink/65 text-ink-foreground backdrop-blur-xl",
+        className: "fixed inset-x-0 top-0 z-40 border-b border-ink-foreground/10 bg-ink/80 text-ink-foreground backdrop-blur-xl",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 md:h-20  md:px-8",
+                className: "mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 md:h-20 md:px-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                         href: "#topo",
-                        className: "flex flex-col leading-none",
-                        "aria-label": "Carmax Peugeot, voltar ao topo",
+                        className: "group flex flex-col leading-none",
+                        "aria-label": "Carmax Veículos e Peugeot, voltar ao topo",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "flex items-center gap-2 text-base font-bold tracking-tight md:text-lg",
+                                className: "flex items-center gap-2.5 text-base font-extrabold tracking-tight md:text-lg",
                                 children: [
-                                    "CARMAX",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "h-4 w-px bg-ink-foreground/40",
-                                        "aria-hidden": "true"
+                                        className: "inline-flex items-center rounded bg-[#DC2626] px-2 py-0.5 font-black tracking-wider text-white shadow-sm",
+                                        children: "CARMAX"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-header.tsx",
-                                        lineNumber: 33,
+                                        lineNumber: 36,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "font-medium tracking-[0.2em]",
+                                        className: "h-4 w-px bg-ink-foreground/30",
+                                        "aria-hidden": "true"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/site-header.tsx",
+                                        lineNumber: 39,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "font-medium tracking-[0.2em] text-ink-foreground",
                                         children: "PEUGEOT"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-header.tsx",
-                                        lineNumber: 34,
+                                        lineNumber: 43,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 31,
+                                lineNumber: 35,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                className: "mt-1 text-[11px] text-ink-foreground/60",
-                                children: "Concessionária Uruguaiana - RS"
+                                className: "mt-1.5 text-[11px] text-ink-foreground/65",
+                                children: "Uruguaiana - RS • Desde 2007"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 36,
+                                lineNumber: 47,
                                 columnNumber: 11
                             }, this)
                         ]
@@ -1839,29 +1914,29 @@ function SiteHeader({ onLinhaPro }) {
                                         children: link.label
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-header.tsx",
-                                        lineNumber: 43,
+                                        lineNumber: 56,
                                         columnNumber: 17
                                     }, this)
                                 }, link.href, false, {
                                     fileName: "[project]/components/carmax/site-header.tsx",
-                                    lineNumber: 42,
+                                    lineNumber: 55,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/components/carmax/site-header.tsx",
-                            lineNumber: 40,
+                            lineNumber: 53,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/components/carmax/site-header.tsx",
-                        lineNumber: 39,
+                        lineNumber: 52,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "ml-auto hidden items-center gap-3 whitespace-nowrap md:flex xl:ml-0",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de agendar um test drive na Carmax Peugeot."),
+                                href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de agendar um test drive na Carmax Uruguaiana."),
                                 target: "_blank",
                                 rel: "noopener noreferrer",
                                 className: "flex items-center gap-2 rounded-md border border-ink-foreground/25 px-4 py-2.5 text-sm font-semibold transition-colors hover:border-ink-foreground/60",
@@ -1871,41 +1946,41 @@ function SiteHeader({ onLinhaPro }) {
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-header.tsx",
-                                        lineNumber: 62,
+                                        lineNumber: 77,
                                         columnNumber: 13
                                     }, this),
                                     "Agendar Test Drive"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 56,
+                                lineNumber: 69,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de falar com um consultor da Carmax Peugeot."),
+                                href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de falar com um consultor da Carmax Uruguaiana."),
                                 target: "_blank",
                                 rel: "noopener noreferrer",
-                                className: "flex items-center gap-2 rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-accent-foreground transition-opacity hover:opacity-90",
+                                className: "flex items-center gap-2 rounded-md bg-[#DC2626] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#B91C1C]",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
                                         className: "size-4",
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/site-header.tsx",
-                                        lineNumber: 71,
+                                        lineNumber: 88,
                                         columnNumber: 13
                                     }, this),
                                     "Falar com Consultor"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 65,
+                                lineNumber: 80,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/site-header.tsx",
-                        lineNumber: 55,
+                        lineNumber: 68,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -1913,35 +1988,35 @@ function SiteHeader({ onLinhaPro }) {
                         onClick: ()=>setOpen((v)=>!v),
                         "aria-expanded": open,
                         "aria-controls": "menu-mobile",
-                        className: "flex size-10 items-center justify-center rounded-md border border-ink-foreground/20 lg:hidden",
+                        className: "flex size-10 items-center justify-center rounded-md border border-ink-foreground/20 xl:hidden",
                         children: [
                             open ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$x$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__X$3e$__["X"], {
                                 className: "size-5",
                                 "aria-hidden": "true"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 83,
-                                columnNumber: 19
+                                lineNumber: 101,
+                                columnNumber: 13
                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$menu$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Menu$3e$__["Menu"], {
                                 className: "size-5",
                                 "aria-hidden": "true"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 83,
-                                columnNumber: 65
+                                lineNumber: 103,
+                                columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 className: "sr-only",
                                 children: open ? "Fechar menu" : "Abrir menu"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 84,
+                                lineNumber: 105,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/site-header.tsx",
-                        lineNumber: 76,
+                        lineNumber: 93,
                         columnNumber: 9
                     }, this)
                 ]
@@ -1952,7 +2027,7 @@ function SiteHeader({ onLinhaPro }) {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 id: "menu-mobile",
-                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("border-t border-ink-foreground/10 bg-ink/95 lg:hidden", open ? "block" : "hidden"),
+                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("border-t border-ink-foreground/10 bg-ink/95 xl:hidden", open ? "block" : "hidden"),
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
                     "aria-label": "Menu móvel",
                     className: "mx-auto flex max-w-7xl flex-col gap-1 px-4 py-4",
@@ -1964,14 +2039,14 @@ function SiteHeader({ onLinhaPro }) {
                                 children: link.label
                             }, link.href, false, {
                                 fileName: "[project]/components/carmax/site-header.tsx",
-                                lineNumber: 94,
+                                lineNumber: 121,
                                 columnNumber: 13
                             }, this)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2 md:hidden",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                    href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de agendar um test drive na Carmax Peugeot."),
+                                    href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de agendar um test drive na Carmax Uruguaiana."),
                                     target: "_blank",
                                     rel: "noopener noreferrer",
                                     className: "flex items-center justify-center gap-2 rounded-md border border-ink-foreground/25 px-4 py-3 text-sm font-semibold",
@@ -1981,52 +2056,52 @@ function SiteHeader({ onLinhaPro }) {
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/site-header.tsx",
-                                            lineNumber: 110,
+                                            lineNumber: 139,
                                             columnNumber: 15
                                         }, this),
                                         "Agendar Test Drive"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/carmax/site-header.tsx",
-                                    lineNumber: 104,
+                                    lineNumber: 131,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                    href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de falar com um consultor da Carmax Peugeot."),
+                                    href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])("Olá! Gostaria de falar com um consultor da Carmax Uruguaiana."),
                                     target: "_blank",
                                     rel: "noopener noreferrer",
-                                    className: "flex items-center justify-center gap-2 rounded-md bg-accent px-4 py-3 text-sm font-semibold text-accent-foreground",
+                                    className: "flex items-center justify-center gap-2 rounded-md bg-[#DC2626] px-4 py-3 text-sm font-semibold text-white hover:bg-[#B91C1C]",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
                                             className: "size-4",
                                             "aria-hidden": "true"
                                         }, void 0, false, {
                                             fileName: "[project]/components/carmax/site-header.tsx",
-                                            lineNumber: 119,
+                                            lineNumber: 150,
                                             columnNumber: 15
                                         }, this),
                                         "Falar com Consultor"
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/carmax/site-header.tsx",
-                                    lineNumber: 113,
+                                    lineNumber: 142,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/components/carmax/site-header.tsx",
-                            lineNumber: 103,
+                            lineNumber: 130,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/components/carmax/site-header.tsx",
-                    lineNumber: 92,
+                    lineNumber: 116,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/components/carmax/site-header.tsx",
-                lineNumber: 88,
+                lineNumber: 109,
                 columnNumber: 7
             }, this)
         ]
@@ -2331,13 +2406,19 @@ __turbopack_context__.s([
     ()=>VehicleDrawer
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__ = __turbopack_context__.i("[project]/node_modules/next/dist/client/image-component.js [app-ssr] (ecmascript) <export Image as default>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Check$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/check.mjs [app-ssr] (ecmascript) <export default as Check>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/chevron-left.mjs [app-ssr] (ecmascript) <export default as ChevronLeft>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/chevron-right.mjs [app-ssr] (ecmascript) <export default as ChevronRight>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/message-circle.mjs [app-ssr] (ecmascript) <export default as MessageCircle>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/sheet.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/vehicles.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$carmax$2f$tech$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/carmax/tech-badge.tsx [app-ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/utils.ts [app-ssr] (ecmascript)");
 "use client";
+;
+;
 ;
 ;
 ;
@@ -2350,27 +2431,57 @@ function VehicleDrawer({ vehicle, onClose, onSimulate }) {
         onOpenChange: (open)=>!open && onClose(),
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SheetContent"], {
             side: "right",
+            onOpenAutoFocus: (e)=>e.preventDefault(),
             className: "w-full gap-0 overflow-y-auto bg-card p-0 sm:max-w-xl",
             children: vehicle && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(DrawerBody, {
                 vehicle: vehicle,
                 onSimulate: onSimulate
             }, void 0, false, {
                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                lineNumber: 19,
+                lineNumber: 39,
                 columnNumber: 21
             }, this)
         }, void 0, false, {
             fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-            lineNumber: 18,
+            lineNumber: 34,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-        lineNumber: 17,
+        lineNumber: 33,
         columnNumber: 5
     }, this);
 }
 function DrawerBody({ vehicle, onSimulate }) {
+    const [photoIndex, setPhotoIndex] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(0);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
+        setPhotoIndex(0);
+    }, [
+        vehicle.id
+    ]);
+    const extraImages = vehicle.images;
+    const gallery = extraImages && extraImages.length > 0 ? extraImages.map((src, idx)=>({
+            label: idx === 0 ? "01. Exterior" : idx === 1 ? "02. Interior" : `0${idx + 1}. Detalhes`,
+            src,
+            caption: `${vehicle.name} ${vehicle.version}`
+        })) : [
+        {
+            label: "01. Exterior",
+            src: vehicle.image,
+            caption: `Design exterior • ${vehicle.name} ${vehicle.version}`
+        },
+        {
+            label: "02. Cabine & Tecnologia",
+            src: vehicle.image,
+            caption: `Ergonomia e conectividade • ${vehicle.highlights[0] ?? "Acabamento Peugeot"}`
+        },
+        {
+            label: `03. ${vehicle.capacityLabel}`,
+            src: vehicle.image,
+            caption: `${vehicle.capacityLabel}: ${vehicle.capacity}`
+        }
+    ];
+    const currentPhoto = gallery[photoIndex] ?? gallery[0];
     const specs = [
         [
             "Ano / Modelo",
@@ -2398,32 +2509,122 @@ function DrawerBody({ vehicle, onSimulate }) {
         ]
     ];
     const fromInstallment = (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["monthlyPayment"])(vehicle.financedPrice * 0.5, 60);
-    const proposalMessage = `Olá! Tenho interesse no ${vehicle.name} ${vehicle.version} (${vehicle.year}) anunciado por ${__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["brl"].format(vehicle.price)} à vista. Gostaria de receber uma proposta.`;
+    const proposalMessage = `Olá, equipe Carmax! Tenho interesse no ${vehicle.name} ${vehicle.version} (${vehicle.year}) anunciado por ${__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["brl"].format(vehicle.price)} à vista. Gostaria de receber uma proposta.`;
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative aspect-[16/10] w-full shrink-0 bg-secondary",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
-                    src: vehicle.image,
-                    alt: `${vehicle.name} ${vehicle.version}`,
-                    fill: true,
-                    sizes: "(min-width: 640px) 576px, 100vw",
-                    className: "object-cover"
-                }, void 0, false, {
-                    fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                    lineNumber: 40,
-                    columnNumber: 9
-                }, this)
-            }, void 0, false, {
+                className: "relative aspect-[16/10] w-full shrink-0 overflow-hidden bg-ink",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$image$2d$component$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__Image__as__default$3e$__["default"], {
+                        src: currentPhoto.src,
+                        alt: currentPhoto.caption,
+                        fill: true,
+                        sizes: "(min-width: 640px) 576px, 100vw",
+                        className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("object-cover transition-transform duration-500", photoIndex === 1 && "scale-125 object-center", photoIndex === 2 && "scale-110 object-right-bottom")
+                    }, void 0, false, {
+                        fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                        lineNumber: 105,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        "aria-hidden": "true",
+                        className: "absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
+                    }, void 0, false, {
+                        fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                        lineNumber: 116,
+                        columnNumber: 9
+                    }, this),
+                    gallery.length > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                onClick: ()=>setPhotoIndex((prev)=>(prev - 1 + gallery.length) % gallery.length),
+                                "aria-label": "Foto anterior",
+                                className: "absolute left-3 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/55 text-white backdrop-blur-sm transition-colors hover:bg-black/80",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$left$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronLeft$3e$__["ChevronLeft"], {
+                                    className: "size-4"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                    lineNumber: 133,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                lineNumber: 123,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                type: "button",
+                                onClick: ()=>setPhotoIndex((prev)=>(prev + 1) % gallery.length),
+                                "aria-label": "Próxima foto",
+                                className: "absolute right-3 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full bg-black/55 text-white backdrop-blur-sm transition-colors hover:bg-black/80",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$right$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronRight$3e$__["ChevronRight"], {
+                                    className: "size-4"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                    lineNumber: 143,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                lineNumber: 135,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "absolute inset-x-3 bottom-3 flex items-center justify-between gap-2",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex flex-wrap gap-1.5",
+                                        children: gallery.map((item, idx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                type: "button",
+                                                onClick: ()=>setPhotoIndex(idx),
+                                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded px-2.5 py-1 text-[11px] font-semibold transition-colors", idx === photoIndex ? "bg-[#DC2626] text-white" : "bg-black/60 text-white/80 backdrop-blur-sm hover:bg-black/80"),
+                                                children: item.label
+                                            }, item.label, false, {
+                                                fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                                lineNumber: 149,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                        lineNumber: 147,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "rounded bg-black/60 px-2 py-0.5 text-[11px] font-medium tabular-nums text-white/90",
+                                        children: [
+                                            photoIndex + 1,
+                                            "/",
+                                            gallery.length
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                        lineNumber: 164,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                                lineNumber: 146,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/carmax/vehicle-drawer.tsx",
+                        lineNumber: 122,
+                        columnNumber: 11
+                    }, this)
+                ]
+            }, void 0, true, {
                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                lineNumber: 39,
+                lineNumber: 104,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex flex-col gap-8 p-6 md:p-8",
+                className: "flex flex-col gap-6 p-5 md:gap-8 md:p-8",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "flex flex-col gap-3",
+                        className: "flex flex-col gap-2.5",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "flex flex-wrap gap-1.5",
@@ -2433,20 +2634,20 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         children: vehicle.year
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 52,
+                                        lineNumber: 175,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$carmax$2f$tech$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["TechBadge"], {
                                         vehicle: vehicle
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 53,
+                                        lineNumber: 178,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 51,
+                                lineNumber: 174,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SheetTitle"], {
@@ -2458,7 +2659,7 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 55,
+                                lineNumber: 180,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$sheet$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SheetDescription"], {
@@ -2466,13 +2667,13 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 children: vehicle.description
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 58,
+                                lineNumber: 183,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                        lineNumber: 50,
+                        lineNumber: 173,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2482,20 +2683,20 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 children: "Ficha técnica"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 64,
+                                lineNumber: 189,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dl", {
                                 className: "mt-3 divide-y divide-border border-y border-border",
                                 children: specs.map(([label, value])=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "flex items-baseline justify-between gap-4 py-3 text-sm",
+                                        className: "flex items-baseline justify-between gap-4 py-2.5 text-sm",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dt", {
                                                 className: "text-muted-foreground",
                                                 children: label
                                             }, void 0, false, {
                                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                                lineNumber: 68,
+                                                lineNumber: 196,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("dd", {
@@ -2503,24 +2704,24 @@ function DrawerBody({ vehicle, onSimulate }) {
                                                 children: value
                                             }, void 0, false, {
                                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                                lineNumber: 69,
+                                                lineNumber: 197,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, label, true, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 67,
+                                        lineNumber: 192,
                                         columnNumber: 15
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 65,
+                                lineNumber: 190,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                        lineNumber: 63,
+                        lineNumber: 188,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2530,7 +2731,7 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 children: "Destaques de série"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 76,
+                                lineNumber: 206,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -2539,29 +2740,29 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         className: "flex items-start gap-2 text-sm",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$check$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Check$3e$__["Check"], {
-                                                className: "mt-0.5 size-4 shrink-0 text-primary",
+                                                className: "mt-0.5 size-4 shrink-0 text-[#DC2626]",
                                                 "aria-hidden": "true"
                                             }, void 0, false, {
                                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                                lineNumber: 80,
+                                                lineNumber: 210,
                                                 columnNumber: 17
                                             }, this),
                                             item
                                         ]
                                     }, item, true, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 79,
+                                        lineNumber: 209,
                                         columnNumber: 15
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 77,
+                                lineNumber: 207,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                        lineNumber: 75,
+                        lineNumber: 205,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2575,7 +2776,7 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         children: "À vista"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 89,
+                                        lineNumber: 222,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2583,13 +2784,13 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["brl"].format(vehicle.price)
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 90,
+                                        lineNumber: 223,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 88,
+                                lineNumber: 221,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2600,21 +2801,21 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         children: "Financiado"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 93,
+                                        lineNumber: 228,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "text-xl font-bold text-primary tabular-nums",
+                                        className: "text-xl font-bold text-[#DC2626] tabular-nums",
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["brl"].format(vehicle.financedPrice)
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 94,
+                                        lineNumber: 229,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 92,
+                                lineNumber: 227,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2627,19 +2828,19 @@ function DrawerBody({ vehicle, onSimulate }) {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["brl"].format(fromInstallment)
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 98,
+                                        lineNumber: 235,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 96,
+                                lineNumber: 233,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                        lineNumber: 87,
+                        lineNumber: 220,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2649,21 +2850,21 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 href: (0, __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$vehicles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["whatsappLink"])(proposalMessage),
                                 target: "_blank",
                                 rel: "noopener noreferrer",
-                                className: "flex flex-1 items-center justify-center gap-2 rounded-md bg-foreground px-5 py-3.5 text-sm font-semibold text-background transition-opacity hover:opacity-90",
+                                className: "flex flex-1 items-center justify-center gap-2 rounded-md bg-[#DC2626] px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#B91C1C]",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$message$2d$circle$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__MessageCircle$3e$__["MessageCircle"], {
                                         className: "size-4",
                                         "aria-hidden": "true"
                                     }, void 0, false, {
                                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                        lineNumber: 109,
+                                        lineNumber: 248,
                                         columnNumber: 13
                                     }, this),
                                     "Solicitar Proposta"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 103,
+                                lineNumber: 242,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2673,25 +2874,25 @@ function DrawerBody({ vehicle, onSimulate }) {
                                 children: "Simular Financiamento"
                             }, void 0, false, {
                                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                                lineNumber: 112,
+                                lineNumber: 251,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                        lineNumber: 102,
+                        lineNumber: 241,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-                lineNumber: 49,
+                lineNumber: 172,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/components/carmax/vehicle-drawer.tsx",
-        lineNumber: 38,
+        lineNumber: 103,
         columnNumber: 5
     }, this);
 }

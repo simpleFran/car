@@ -1,18 +1,25 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import Image from "next/image"
-import { ArrowRight, BadgePercent, ChevronLeft, ChevronRight, KeyRound, Repeat } from "lucide-react"
-import { cn } from "@/lib/utils"
+import { useState } from "react";
+import Image from "next/image";
+import {
+  ArrowRight,
+  BadgePercent,
+  ChevronLeft,
+  ChevronRight,
+  KeyRound,
+  Repeat,
+} from "lucide-react";
+import { cn } from "@/lib/utils";
 
 type Slide = {
-  vehicleId: string
-  model: string
-  badge: string
-  title: string
-  subtitle: string
-  image: string
-}
+  vehicleId: string;
+  model: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  image: string;
+};
 
 const slides: Slide[] = [
   {
@@ -20,7 +27,8 @@ const slides: Slide[] = [
     model: "Peugeot 2008 GT MHEV 2027",
     badge: "NOVIDADE 2027 • HÍBRIDO LEVE",
     title: "O Futuro da Condução Urbana.",
-    subtitle: "Novo SUV Peugeot 2008 GT Híbrido Leve 12V. Tecnologia i-Cockpit® 3D e design felino.",
+    subtitle:
+      "Novo SUV Peugeot 2008 GT Híbrido Leve 12V. Tecnologia i-Cockpit® 3D e design felino.",
     image: "/images/hero-2008-gt.png",
   },
   {
@@ -28,7 +36,8 @@ const slides: Slide[] = [
     model: "Peugeot 208 GT MHEV 2027",
     badge: "LINHA 2027",
     title: "Instinto Esportivo, Eficiência Híbrida.",
-    subtitle: "Hatchback com motor Turbo 200 MHEV, teto panorâmico e faróis Full LED.",
+    subtitle:
+      "Hatchback com motor Turbo 200 MHEV, teto panorâmico e faróis Full LED.",
     image: "/images/hero-208-gt.png",
   },
   {
@@ -36,36 +45,38 @@ const slides: Slide[] = [
     model: "Peugeot E-2008 GT 100% Elétrico",
     badge: "100% ELÉTRICO",
     title: "Silêncio Absoluto. Torque Instantâneo.",
-    subtitle: "158 cv de potência elétrica com acabamento europeu em Alcântara.",
+    subtitle:
+      "158 cv de potência elétrica com acabamento europeu em Alcântara.",
     image: "/images/hero-e2008.png",
   },
-]
+];
 
 const highlights = [
   { icon: KeyRound, label: "Entrega Imediata em Uruguaiana" },
   { icon: BadgePercent, label: "Taxa Especial de Financiamento" },
   { icon: Repeat, label: "Avaliação Justa do seu Usado" },
-]
+];
 
-const SLIDE_DURATION_MS = 7000
+const SLIDE_DURATION_MS = 7000;
 
 type HeroCarouselProps = {
-  onExplore: (vehicleId: string) => void
-  onSimulate: (vehicleId: string) => void
-}
+  onExplore: (vehicleId: string) => void;
+  onSimulate: (vehicleId: string) => void;
+};
 
 export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
-  const [active, setActive] = useState(0)
-  const [paused, setPaused] = useState(false)
+  const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
 
-  const go = (index: number) => setActive((index + slides.length) % slides.length)
+  const go = (index: number) =>
+    setActive((index + slides.length) % slides.length);
 
   return (
     <section
       id="topo"
       aria-roledescription="carrossel"
       aria-label="Destaques Peugeot 2027"
-      className="relative isolate h-svh min-h-[680px] overflow-hidden bg-ink text-ink-foreground"
+      className="relative isolate h-svh min-h-[640px] max-h-[960px] overflow-hidden bg-ink text-ink-foreground"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -80,7 +91,9 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
           aria-hidden={index !== active}
           className={cn(
             "absolute inset-0 transition-opacity duration-1000 ease-out",
-            index === active ? "z-10 opacity-100" : "pointer-events-none z-0 opacity-0",
+            index === active
+              ? "z-10 opacity-100"
+              : "pointer-events-none z-0 opacity-0",
           )}
         >
           <Image
@@ -96,39 +109,48 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-r from-ink via-ink/75 to-ink/10 md:via-ink/55"
+            className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/15 md:via-ink/60"
           />
-          <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-64 bg-gradient-to-t from-ink to-transparent" />
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-ink to-transparent"
+          />
 
           {index === active && (
-            <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-end px-4 pb-52 pt-28 md:px-8 md:pb-60">
-              <div className="flex max-w-2xl flex-col gap-6">
+            <div className="relative mx-auto flex h-full max-w-7xl flex-col justify-center px-4 pb-36 pt-24 md:px-8 md:pb-44 md:pt-28">
+              <div className="flex max-w-2xl flex-col gap-4 md:gap-5">
                 <span
-                  className="hero-rise w-fit rounded-sm border border-accent/40 bg-accent/10 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] text-accent"
+                  className="hero-rise w-fit rounded-sm border border-[#EF4444]/50 bg-[#DC2626]/20 px-3 py-1.5 text-[11px] font-semibold tracking-[0.18em] text-[#ed8888]"
                   style={{ animationDelay: "100ms" }}
                 >
                   {slide.badge}
                 </span>
-                <p className="hero-rise text-sm font-medium text-ink-foreground/60" style={{ animationDelay: "180ms" }}>
+                <p
+                  className="hero-rise text-sm font-medium text-ink-foreground/70"
+                  style={{ animationDelay: "180ms" }}
+                >
                   {slide.model}
                 </p>
                 <h1
-                  className="hero-rise text-balance text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-7xl"
+                  className="hero-rise text-balance text-3xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl"
                   style={{ animationDelay: "260ms" }}
                 >
                   {slide.title}
                 </h1>
                 <p
-                  className="hero-rise max-w-xl text-pretty text-base leading-relaxed text-ink-foreground/75 md:text-lg"
+                  className="hero-rise max-w-xl text-pretty text-sm leading-relaxed text-ink-foreground/75 sm:text-base md:text-lg"
                   style={{ animationDelay: "360ms" }}
                 >
                   {slide.subtitle}
                 </p>
-                <div className="hero-rise flex flex-wrap gap-3 pt-2" style={{ animationDelay: "460ms" }}>
+                <div
+                  className="hero-rise flex flex-wrap gap-3 pt-1"
+                  style={{ animationDelay: "460ms" }}
+                >
                   <button
                     type="button"
                     onClick={() => onExplore(slide.vehicleId)}
-                    className="flex items-center gap-2 rounded-md bg-ink-foreground px-6 py-3.5 text-sm font-semibold text-ink transition-opacity hover:opacity-90"
+                    className="flex items-center gap-2 rounded-md bg-ink-foreground px-6 py-3 text-sm font-semibold text-ink transition-opacity hover:opacity-90"
                   >
                     Explorar Modelo
                     <ArrowRight className="size-4" aria-hidden="true" />
@@ -136,7 +158,7 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
                   <button
                     type="button"
                     onClick={() => onSimulate(slide.vehicleId)}
-                    className="rounded-md border border-ink-foreground/30 px-6 py-3.5 text-sm font-semibold transition-colors hover:border-accent hover:text-accent"
+                    className="rounded-md border border-ink-foreground/30 px-6 py-3 text-sm font-semibold transition-colors hover:border-[#EF4444] hover:text-[#FCA5A5]"
                   >
                     Simular Parcelas
                   </button>
@@ -147,7 +169,7 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
         </div>
       ))}
 
-      <div className="absolute inset-x-0 bottom-28 z-20 md:bottom-32">
+      <div className="absolute inset-x-0 bottom-24 z-20 md:bottom-28">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 md:px-8">
           <div className="flex flex-1 items-center gap-2 md:max-w-md">
             {slides.map((slide, index) => (
@@ -163,7 +185,7 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
                   {index === active && (
                     <span
                       key={`progress-${active}`}
-                      className="absolute inset-0 origin-left bg-accent motion-reduce:animate-none"
+                      className="absolute inset-0 origin-left bg-[#DC2626] motion-reduce:animate-none"
                       style={{
                         animation: `hero-progress ${SLIDE_DURATION_MS}ms linear forwards`,
                         animationPlayState: paused ? "paused" : "running",
@@ -171,15 +193,20 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
                       onAnimationEnd={() => go(active + 1)}
                     />
                   )}
-                  {index < active && <span className="absolute inset-0 bg-ink-foreground/50" />}
+                  {index < active && (
+                    <span className="absolute inset-0 bg-ink-foreground/50" />
+                  )}
                 </span>
                 <span
                   className={cn(
                     "hidden text-xs tabular-nums transition-colors sm:block",
-                    index === active ? "text-ink-foreground" : "text-ink-foreground/45 group-hover:text-ink-foreground/75",
+                    index === active
+                      ? "text-ink-foreground"
+                      : "text-ink-foreground/45 group-hover:text-ink-foreground/75",
                   )}
                 >
-                  {String(index + 1).padStart(2, "0")} · {slide.model.replace("Peugeot ", "").replace(" 2027", "")}
+                  {String(index + 1).padStart(2, "0")} ·{" "}
+                  {slide.model.replace("Peugeot ", "").replace(" 2027", "")}
                 </span>
               </button>
             ))}
@@ -188,7 +215,7 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
             <button
               type="button"
               onClick={() => go(active - 1)}
-              className="flex size-11 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground"
+              className="flex size-10 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground md:size-11"
             >
               <ChevronLeft className="size-5" aria-hidden="true" />
               <span className="sr-only">Slide anterior</span>
@@ -196,7 +223,7 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
             <button
               type="button"
               onClick={() => go(active + 1)}
-              className="flex size-11 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground"
+              className="flex size-10 items-center justify-center rounded-full border border-ink-foreground/25 transition-colors hover:border-ink-foreground md:size-11"
             >
               <ChevronRight className="size-5" aria-hidden="true" />
               <span className="sr-only">Próximo slide</span>
@@ -205,19 +232,24 @@ export function HeroCarousel({ onExplore, onSimulate }: HeroCarouselProps) {
         </div>
       </div>
 
-      <div className="absolute inset-x-0 bottom-4 z-20 px-4 md:bottom-6 md:px-8">
+      <div className="absolute inset-x-0 bottom-3 z-20 px-4 md:bottom-5 md:px-8">
         <ul className="mx-auto grid max-w-7xl grid-cols-3 overflow-hidden rounded-lg border border-ink-foreground/10 bg-ink-foreground/5 backdrop-blur-xl">
           {highlights.map(({ icon: Icon, label }) => (
             <li
               key={label}
-              className="flex flex-col items-start gap-2 border-r border-ink-foreground/10 px-3 py-3 last:border-r-0 sm:flex-row sm:items-center sm:gap-3 md:px-6 md:py-4"
+              className="flex flex-col items-start gap-1.5 border-r border-ink-foreground/10 px-3 py-2.5 last:border-r-0 sm:flex-row sm:items-center sm:gap-3 md:px-6 md:py-3.5"
             >
-              <Icon className="size-5 shrink-0 text-accent" aria-hidden="true" />
-              <span className="text-xs font-medium leading-snug text-ink-foreground/85 md:text-sm">{label}</span>
+              <Icon
+                className="size-4 shrink-0 text-[#EF4444] md:size-5"
+                aria-hidden="true"
+              />
+              <span className="text-[11px] font-medium leading-snug text-ink-foreground/85 md:text-sm">
+                {label}
+              </span>
             </li>
           ))}
         </ul>
       </div>
     </section>
-  )
+  );
 }
